@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "source": "repo-study",
+  "repo": {
+    "owner": "ChromeDevTools",
+    "name": "chrome-devtools-mcp",
+    "url": "git@github.com:ChromeDevTools/chrome-devtools-mcp.git",
+    "commitSha": "7ff7c76f62f98688e8a94056162d89a562e6b3dc",
+    "clonedAt": "2026-04-07",
+    "defaultBranch": "main"
+  },
+  "topics": [],
+  "studyPath": "/Users/jiashengwang/chrome-devtools-mcp-study"
+}
