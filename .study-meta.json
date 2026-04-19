@@ -9,6 +9,21 @@
     "clonedAt": "2026-04-07",
     "defaultBranch": "main"
   },
-  "topics": [],
+  "topics": [
+    {
+      "id": "architecture",
+      "title": "架构全面研究",
+      "questions": ["全面了解项目架构、MCP 协议实现、浏览器控制机制"],
+      "notes": [
+        "notes/architecture-overview.md",
+        "notes/tools-deep-dive.md",
+        "notes/mcp-server-guide.md",
+        "notes/mcp-tools-pattern-skill.md"
+      ],
+      "progress": "completed",
+      "outputs": ["guide", "skill"],
+      "studiedAt": "2026-04-07"
+    }
+  ],
   "studyPath": "/Users/jiashengwang/chrome-devtools-mcp-study"
 }
